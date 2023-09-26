@@ -1,0 +1,36 @@
+0. Reto cambio de inicio por defecto:
+ - Descripción: Verifica cual es el modo en que inicia tu Linux por defecto, cambia el modo y 
+comprueba el cambio. Deja por defecto el modo que prefieras.
+ - Objetivo: Aprender a cambiar el modo por defecto en SystemD
+Como primer reto tuvimos que cambiar nuestro entorno gráfico, teníamos que pasar de interfaz gráfica a línea de consola, lo hice con los comandos que se muestran en esta imagen. Una vez hecho eso solo reinicio mi máquina para que empiece por la línea de comandos.
+![Imagen de WhatsApp 2023-09-25 a las 18 32 01](https://github.com/aldahirleal/Retos/assets/113445704/d4ccbe52-247e-4b61-8d03-00df67ce3dc1)
+En esta imagen se muestra mi interfaz gráfica por comandos
+![Imagen de WhatsApp 2023-09-25 a las 18 32 02](https://github.com/aldahirleal/Retos/assets/113445704/28f14132-9fe8-4bfc-af58-a32c22b8e8ea)
+Luego para volver a cambiar la interfaz gráfica puse los comandos que nuevamente se muestran en la imagen. Para terminar, solo es cuestión de reiniciar
+![Imagen de WhatsApp 2023-09-25 a las 18 32 03](https://github.com/aldahirleal/Retos/assets/113445704/a97fb539-962e-41ac-8057-ed76b683fe94)
+1. Reto del Servidor Web Personalizado:
+ - Descripción: Crea un servicio para el servidor web instalado desde código fuente.
+ - Objetivo: Aprender a configurar servicios personalizados en ubicaciones no estándar.
+Para este reto me base en el pdf que me dio el profesor en el cual solo teníamos que ir siguiendo las instrucciones, para lograr el objetivo, en esta imagen podemos los comandos que utilice y lo que tiene que mostrar.
+![Imagen de WhatsApp 2023-09-25 a las 18 32 00](https://github.com/aldahirleal/Retos/assets/113445704/54d5d717-bc5e-4000-a0c1-45eadb42265a)
+
+2. Reto del Temporizador:
+ - Descripción: Escribe un script que genere un archivo de registro con la fecha y hora actual en 
+/var/log/mi-log.log. Luego, deben crear un servicio systemd para ejecutar el script y un 
+temporizador (timer) que ejecute el servicio cada 5 minutos.
+ - Objetivo: Entender cómo funcionan los temporizadores y cómo pueden ser usados para programar 
+la ejecución de servicios.
+3. Reto del Servicio Dependiente:
+ - Descripción: Configura dos servicios: servicioA y servicioB. servicioB no debe poder iniciar a 
+menos que servicioA esté en funcionamiento.
+ - Objetivo: Aprender sobre las dependencias entre servicios y cómo configurarlas usando directivas 
+como Requires, After, entre otras.
+4. Reto de la Restricción de Recursos:
+ - Descripción: Configurar un servicio que inicie un proceso que consuma una gran cantidad de CPU 
+(por ejemplo, un bucle infinito en Python o Bash). Luego, debes limitar el uso de CPU de ese servicio 
+al 10% utilizando systemd.
+ - Objetivo: Aprender a gestionar y restringir los recursos (como CPU, memoria) que un servicio 
+puede usar.
+5. Reto del Análisis de Fallos:
+- Descripción: Se tiene el siguiente archivo de servicio:
+
