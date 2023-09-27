@@ -32,11 +32,22 @@ COMANDOS
 
 SALIDA
 
-![Imagen de WhatsApp 2023-09-26 a las 12 39 08](https://github.com/aldahirleal/Retos/assets/113445704/38dd4b8f-467c-4bc4-be64-8340102c36a5)
+![Imagen
+![Servios](https://github.com/aldahirleal/Retos/assets/113445704/032771eb-8a85-42f1-a205-16c2b7d2e3a9)
+ de WhatsApp 2023-09-26 a las 12 39 08](https://github.com/aldahirleal/Retos/assets/113445704/38dd4b8f-467c-4bc4-be64-8340102c36a5)
 
 3. Reto del Servicio Dependiente:
  - Descripción: Configura dos servicios: servicioA y servicioB. servicioB no debe poder iniciar a menos que servicioA esté en funcionamiento.
  - Objetivo: Aprender sobre las dependencias entre servicios y cómo configurarlas usando directivas como Requires, After, entre otras.
+
+Para este reto cree dos scrips dentro de /etc/system/sytemd para el funcionamiento requerido acontinuacion pongo captura de los scrips creados en el directorio.
+
+![imagen](https://github.com/aldahirleal/Retos/assets/113445704/f7a68feb-a2da-42a6-91bc-9c014e41a6ac)
+ 
+Salida de los scrip usando cat y la ruta donde esta mi scrip
+
+![imagen](https://github.com/aldahirleal/Retos/assets/113445704/c5e866d9-cc67-4f3c-8d17-09c4c0bb22ab)
+
 4. Reto de la Restricción de Recursos:
  - Descripción: Configurar un servicio que inicie un proceso que consuma una gran cantidad de CPU 
 (por ejemplo, un bucle infinito en Python o Bash). Luego, debes limitar el uso de CPU de ese servicio 
