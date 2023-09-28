@@ -54,6 +54,14 @@ Salida de los scrip usando cat y la ruta donde esta mi scrip
 al 10% utilizando systemd.
  - Objetivo: Aprender a gestionar y restringir los recursos (como CPU, memoria) que un servicio 
 puede usar.
+
+Para este trabajo hice 2 scrips, uno donde esta mi servicio de cpu.servicio, y otro donde está mi ejecutable, que al final lo que hice en vez de ejecutar mi scrip desde el sistema operativo, lo ejecuté desde el scrips de cpu.servicio como se muestra a continuación.
+
+![Imagen de WhatsApp 2023-09-28 a las 10 27 42](https://github.com/aldahirleal/Retos/assets/113445704/edce6134-d0fc-4c97-a5b4-30f81590f11a)
+
+Esta es mi salida una vez reiniciando y ejecutando mi servicio
+![Imagen de WhatsApp 2023-09-28 a las 10 56 51](https://github.com/aldahirleal/Retos/assets/113445704/2638623c-2154-485e-9386-1f0c8eee1542)
+
 5. Reto del Análisis de Fallos:
 - Descripción: Se tiene el siguiente archivo de servicio:
 
