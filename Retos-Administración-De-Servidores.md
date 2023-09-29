@@ -64,4 +64,32 @@ Esta es mi salida una vez reiniciando y ejecutando mi servicio
 
 5. Reto del Análisis de Fallos:
 - Descripción: Se tiene el siguiente archivo de servicio:
+Para este último scrip fue algo tedioso ya que era encontrar el error que tenía el scrip, para que esto lo que hice fue agarrar el servicio que nos dio el maestro que acontinuacion se ve
 
+[Unit]
+Description=Servicio que envia correo
+
+[Service]
+ExecStart=/usr/local/enviarCorreo.sh
+
+[Install]
+WantedBy=multi-user.target
+
+este fue mi servidor con el puedo inicializar y enviar el email, también ocupe este otro script que era el que enviaba el correo al usuario pato
+![Imagen de WhatsApp 2023-09-29 a las 16 09 41](https://github.com/aldahirleal/Retos/assets/113445704/e221b34c-65bf-4c78-b511-4d19088666f1)
+ 
+Las salidas que nos tenían que dar eran las siguientes:
+Para esto lo que hice fue parar mi servidor, reiniciarlo y prenderlo como se muestra a continuación
+
+![Imagen de WhatsApp 2023-09-29 a las 16 09 41](https://github.com/aldahirleal/Retos/assets/113445704/519f267b-36d4-47e3-ba8a-90ac7393086d)
+
+
+Esto era en nuestro usuario pato 
+
+![Imagen de WhatsApp 2023-09-29 a las 16 15 45](https://github.com/aldahirleal/Retos/assets/113445704/c4c902f3-9042-4c20-b236-4ab96f2b0e54)
+ 
+Y esta otra que ya se había enviado
+
+![Imagen de WhatsApp 2023-09-29 a las 16 16 46](https://github.com/aldahirleal/Retos/assets/113445704/cc97bf84-1093-4b44-ae3f-202a4ad82d9b)
+
+Los errores que tenían era que no tenia instalado sendmail, por lo cual no podía ejecutarlo y que no existía el archivo de texto /etc/mensaje.txt, asi es como se pudo resolver este scrip.
